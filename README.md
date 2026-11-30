@@ -1,7 +1,7 @@
 # Chibi-T EFI RMC-RA4M1 Shield
 
 エコマイレッジチャレンジ参戦車両用の自作 ECU シールド基板の KiCad プロジェクトです。  
-RMC-RA4M1(rev.2.0)に重ねて使い、クランク角・カム角・車速・スイッチの入力と、燃料噴射・点火・スタータの出力、センサのアナログ入力をまとめます。
+ArduinoUnoR4 Minima ないし RMC-RA4M1(rev.2.0)に重ねて使い、クランク角・カム角・車速・スイッチの入力と、燃料噴射・点火・スタータの出力、センサのアナログ入力をまとめます。
 
 - 現在の版: **Rev 2.05**(2026-11-30)
 - 回路図: [Chibi-T_EFI_RMC-RA4M1_Shield_2.05.pdf](Chibi-T_EFI_RMC-RA4M1_Shield_2.05.pdf)
@@ -9,15 +9,17 @@ RMC-RA4M1(rev.2.0)に重ねて使い、クランク角・カム角・車速・�
 - KiCad: 10.0 で編集(以前のバージョンでは開けません)
 
 > **Rev 2.05 は未発注・実機未確認です。** 電圧などの値は計算値です。  
-> リポジトリ名は ArduinoUno ですが、現在の基板は RMC-RA4M1 用です。Arduino Uno 用の最終版(Rev 2.00)はタグ [`ArduinoUno-Shield-2.00`](https://github.com/todateman/Chibi-T_EFI_ArduinoUno/tree/ArduinoUno-Shield-2.00) にあります。
+> リポジトリ名は ArduinoUno ですが、現在の基板は ArduinoUnoR4 Minima / RMC-RA4M1 両対応です。  
+> Arduino Uno 用の最終版(Rev 2.00)はタグ [`ArduinoUno-Shield-2.00`](https://github.com/todateman/Chibi-T_EFI_ArduinoUno/tree/ArduinoUno-Shield-2.00) にあります。
 
 ## 関連リポジトリ
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [UNOR4_Chibi-T_EFI](https://github.com/todateman/UNOR4_Chibi-T_EFI) | ECU のファームウェア |
-| Chibi-T_MotorDriver_PCB | インジェクタ・イグナイター・スタータの駆動基板(非公開) |
+| [Chibi-T_MotorDriver_PCB](https://github.com/todateman/Chibi-T_MotorDriver_PCB) | インジェクタ・イグナイター・スタータの駆動基板 |
 | [ArduinoNano_Chibi-T_EFI_Emulator](https://github.com/todateman/ArduinoNano_Chibi-T_EFI_Emulator) | MA735 エンコーダ(A / Z)・カム(G)・スイッチの信号を模擬する、ECU の動作確認用エミュレータ |
+| [Chibi-T_Furoshiki_Logger](https://github.com/todateman/Chibi-T_Furoshiki_Logger) | ドライバー用メーター 兼 データロガー |
 
 ## 構成
 
@@ -69,7 +71,7 @@ flowchart LR
 - 入力は 10kΩ で GND にプルダウンし、1kΩ + 0.1µF の RC と 74HC14(シュミットトリガ)を通す
 - **入力が 5V のとき、マイコンのピンは LOW**(反転)になり、赤の LED が点灯する
 
-### クランク角エンコーダ・SPI(JST EH 6P、3.3V)
+### クランク角エンコーダ・SPI(JST EH 6P、3.3V [スイッチサイエンスMA735搭載デジタル磁気角度センサモジュール（ABZ/PWM出力付き）](https://www.switch-science.com/products/9826))
 
 | コネクタ | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -78,7 +80,7 @@ flowchart LR
 
 U3(TXS0108E)で 3.3V と 5V を変換します。**J17・J19 に 5V の信号をつながないでください。**
 
-### シリアル(JST EH 4P)
+### シリアル(JST EH 4P [Chibi-T_Furoshiki_Logger](https://github.com/todateman/Chibi-T_Furoshiki_Logger)用)
 
 | コネクタ | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
