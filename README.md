@@ -3,12 +3,13 @@
 エコマイレッジチャレンジ参戦車両用の自作 ECU シールド基板の KiCad プロジェクトです。  
 ArduinoUnoR4 Minima ないし RMC-RA4M1(rev.2.0)に重ねて使い、クランク角・カム角・車速・スイッチの入力と、燃料噴射・点火・スタータの出力、センサのアナログ入力をまとめます。
 
-- 現在の版: **Rev 2.05**(2026-11-30)
-- 回路図: [Chibi-T_EFI_RMC-RA4M1_Shield_2.05.pdf](Chibi-T_EFI_RMC-RA4M1_Shield_2.05.pdf)
+- 現在の版: **Rev 2.06**(2026-11-30)
+- 回路図: [Chibi-T_EFI_RMC-RA4M1_Shield_2.06.pdf](Chibi-T_EFI_RMC-RA4M1_Shield_2.06.pdf)
 - 基板: 2 層、約 68.7 × 53.5 mm
 - KiCad: 10.0 で編集(以前のバージョンでは開けません)
 
-> **Rev 2.05 は未発注・実機未確認です。** 電圧などの値は計算値です。  
+> **Rev 2.06 は未発注・実機未確認です。** 電圧などの値は計算値です。  
+> **Rev 2.05 以前の基板では、D4 を出力にしないでください。** 74HC14 の出力(U1-10)と衝突します。  
 > リポジトリ名は ArduinoUno ですが、現在の基板は ArduinoUnoR4 Minima / RMC-RA4M1 両対応です。  
 > Arduino Uno 用の最終版(Rev 2.00)はタグ [`ArduinoUno-Shield-2.00`](https://github.com/todateman/Chibi-T_EFI_ArduinoUno/tree/ArduinoUno-Shield-2.00) にあります。
 
@@ -18,6 +19,7 @@ ArduinoUnoR4 Minima ないし RMC-RA4M1(rev.2.0)に重ねて使い、クラン�
 | --- | --- |
 | [UNOR4_Chibi-T_EFI](https://github.com/todateman/UNOR4_Chibi-T_EFI) | ECU のファームウェア |
 | [Chibi-T_MotorDriver_PCB](https://github.com/todateman/Chibi-T_MotorDriver_PCB) | インジェクタ・イグナイター・スタータの駆動基板 |
+| [XIAO_PulseCreate](https://github.com/todateman/XIAO_PulseCreate) / [XIAO_PulseCreate_PCB](https://github.com/todateman/XIAO_PulseCreate_PCB) | 燃料ポンプ(ダイヤフラム)の加減圧制御バルブの駆動(ファームウェア / 基板) |
 | [ArduinoNano_Chibi-T_EFI_Emulator](https://github.com/todateman/ArduinoNano_Chibi-T_EFI_Emulator) | MA735 エンコーダ(A / Z)・カム(G)・スイッチの信号を模擬する、ECU の動作確認用エミュレータ |
 | [Chibi-T_Furoshiki_Logger](https://github.com/todateman/Chibi-T_Furoshiki_Logger) | ドライバー用メーター 兼 データロガー |
 
@@ -25,10 +27,11 @@ ArduinoUnoR4 Minima ないし RMC-RA4M1(rev.2.0)に重ねて使い、クラン�
 
 ```mermaid
 flowchart LR
-    SW["スイッチ・センサ<br>J12〜J16"] --> HC["RC フィルタ<br>U1 74HC14(反転)"] --> MCU["RMC-RA4M1"]
+    SW["スイッチ・センサ<br>J12〜J15"] --> HC["RC フィルタ<br>U1 74HC14(反転)"] --> MCU["RMC-RA4M1"]
     ENC["エンコーダ J17<br>SPI J19(3.3V)"] <--> LS["U3 TXS0108E<br>3.3V ⇔ 5V"] <--> MCU
     AD["アナログ入力<br>J20 / J21"] --> RC["断線検出<br>RC フィルタ"] --> MCU
     MCU --> FET["Q3〜Q6<br>P-ch MOSFET"] --> OUT["INJ / IGN / STR / RESET<br>J4 / J1 / J5 / J2"]
+    MCU --> INV["U1 74HC14(反転)<br>R32 470Ω"] --> REFILL["再充填要求 J16<br>(XIAO_PulseCreate_PCB)"]
     MCU <--> UART["Q7・Q8<br>レベル変換"] <--> LOG["シリアル J6"]
     PWR["J11 電源入力"] --> PS["F1 → D15 → U4<br>5V DC-DC"] --> MCU
 ```
@@ -66,10 +69,29 @@ flowchart LR
 | J13 | START(スタートスイッチ) | D6 | +5V | 入力 | GND |
 | J14 | G(カム角) | D5 | +5V | 入力 | GND |
 | J15 | WH(車速) | D3 | +5V | 入力 | GND |
-| J16 | (4)(予備) | D4 | +5V | 入力 | GND |
 
 - 入力は 10kΩ で GND にプルダウンし、1kΩ + 0.1µF の RC と 74HC14(シュミットトリガ)を通す
 - **入力が 5V のとき、マイコンのピンは LOW**(反転)になり、赤の LED が点灯する
+
+### 燃料ポンプの再充填要求(JST EH 3P)
+
+| コネクタ | 信号 | マイコンのピン | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- | --- |
+| J16 | REFILL(再充填要求) | D4 | +5V(つながない) | 出力 | GND |
+
+- 接続先は [XIAO_PulseCreate_PCB](https://github.com/todateman/XIAO_PulseCreate_PCB) Rev 1.04 以降の J6。目的と動作は [UNOR4_Chibi-T_EFI#21](https://github.com/todateman/UNOR4_Chibi-T_EFI/issues/21) / [XIAO_PulseCreate#2](https://github.com/todateman/XIAO_PulseCreate/issues/2) を参照
+- **マイコンのピンが LOW のとき、出力が 5V(再充填要求)** になり、緑の LED(D13)が点灯する
+- D4 は R45(10kΩ)で +5V にプルアップしている。ECU のリセット中・電源 OFF・断線では要求が出ない
+- `pinMode(4, OUTPUT)` は、直前の `digitalWrite` にかかわらず D4 を LOW(要求)にすることがある。`pinMode` の直後に `digitalWrite(4, HIGH)` を行う。この間の数 µs の LOW は、両基板の RC で XIAO の入力しきい値(HIGH 2.0V)に届かない
+- 出力には 470Ω(R32)+ 0.1µF(C8)が入る。XIAO 側の分圧(2.2kΩ / 3.3kΩ)を通した D7 の電圧は約 2.7V
+- **1 番(+5V)には何もつながない**
+- **Rev 2.05 以前の J16 は予備入力**で、D4 は 74HC14 の出力につながっている。Rev 2.05 以前の基板で D4 を出力にしないこと
+
+| シールド J16 | XIAO_PulseCreate_PCB J6(JST EH 2P) |
+| --- | --- |
+| 1(+5V) | つながない |
+| 2(REFILL) | 1(REFILL_IN) |
+| 3(GND) | 2(GND) |
 
 ### クランク角エンコーダ・SPI(JST EH 6P、3.3V [スイッチサイエンスMA735搭載デジタル磁気角度センサモジュール（ABZ/PWM出力付き）](https://www.switch-science.com/products/9826))
 
@@ -152,7 +174,7 @@ INJ / IGN / STR の出力は、マイコンのピンが LOW のとき 5V にな�
 | D0 / D1 | シリアル RX / TX | J6 |
 | D2 / D8 / D9 | エンコーダ A / B / Z | J17 |
 | D3 | WH(車速) | J15 |
-| D4 | 予備入力 | J16 |
+| D4 | 燃料ポンプの再充填要求(出力、LOW で要求) | J16 |
 | D5 | G(カム角) | J14 |
 | D6 | START | J13 |
 | D7 | KILL-SW | J12 |
@@ -167,19 +189,20 @@ INJ / IGN / STR の出力は、マイコンのピンが LOW のとき 5V にな�
 
 | ファイル | 内容 |
 | --- | --- |
-| [Chibi-T_EFI_RMC-RA4M1_Shield_2.05.zip](production/Chibi-T_EFI_RMC-RA4M1_Shield_2.05.zip) | ガーバー・ドリル |
+| [Chibi-T_EFI_RMC-RA4M1_Shield_2.06.zip](production/Chibi-T_EFI_RMC-RA4M1_Shield_2.06.zip) | ガーバー・ドリル |
 | [bom.csv](production/bom.csv) | 部品表(LCSC 品番) |
 | [positions.csv](production/positions.csv) | 部品の位置 |
 | [designators.csv](production/designators.csv) / [netlist.ipc](production/netlist.ipc) | リファレンス一覧 / IPC ネットリスト |
 
 - **BOM に含まれない部品(別途用意して実装)**: U4(M78AR05-1、5V DC-DC)、J7〜J10(RMC-RA4M1 との接続用 2.54mm ピンソケット。1×8 / 1×6 / 1×10 / 1×8)
-- 回路図の J22・J23 はハーネス側の表記で、基板にはない
+- 回路図の J22・J23・J24 はハーネス側の表記で、基板にはない
 - 発注時は、JLCPCB のプレビューで部品の向きを確認すること
 
 ## 改版履歴
 
 | Rev | 日付 | 内容 |
 | --- | --- | --- |
+| 2.06 | 2026-11-30 | J16(D4)を予備入力から燃料ポンプの再充填要求の出力に変更(R32 を 470Ω に変更、R45 を D4 のプルアップに変更、R43 を削除、D13 を緑に変更)。未発注([UNOR4_Chibi-T_EFI#21](https://github.com/todateman/UNOR4_Chibi-T_EFI/issues/21)) |
 | 2.05 | 2026-11-30 | V_MON 監視回路(R47・R48・C17)を追加し、J21 を JST EH 3P に変更。シルクの A4 / A5 を訂正。未発注([#2](https://github.com/todateman/Chibi-T_EFI_ArduinoUno/issues/2)) |
 | 2.04 | 2026-11-20 | A/F センサ用の回路(R33・R34・C16)を追加。未発注 |
 | 2.03 | 2025-02-23 | DC-DC を U4 のモジュールに変更し、SPI・ADC 用コネクタを追加。ADC の端子を修正 |
@@ -193,7 +216,7 @@ Rev 2.03・2.04 の J21(ピンヘッダ、実装対象外)は ADC1 に直結し�
 ```txt
 Chibi-T_EFI_ArduinoUno/
 ├── Chibi-T_EFI_ArduinoUno.kicad_pro / .kicad_sch / .kicad_pcb   KiCad プロジェクト
-├── Chibi-T_EFI_RMC-RA4M1_Shield_2.05.pdf                        回路図
+├── Chibi-T_EFI_RMC-RA4M1_Shield_2.06.pdf                        回路図
 ├── production/                                                  製造データ
 ├── SS54/ , M78AR05-0.5/ , DMP32D4SW-7/ , logos.pretty/          使用中の部品・ロゴのライブラリ
 ├── BD9E301EFJ-LBE2/ , XAL4030-472MEC/ , WAFER-HY2.0-4PWZ/ ,

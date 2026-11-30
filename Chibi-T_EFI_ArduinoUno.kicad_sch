@@ -7,7 +7,7 @@
 	(title_block
 		(title "Chibi-T EFI RMC-RA4M1 Shield")
 		(date "2026-11-30")
-		(rev "2.05")
+		(rev "2.06")
 		(company "Chibi-T International")
 		(comment 1 "Tomohiro Kusu")
 	)
@@ -5502,12 +5502,6 @@
 		(uuid "0ead58d3-6946-457b-b25d-b2b4d760f2f1")
 	)
 	(junction
-		(at 351.79 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "117d3e3a-ed28-45f2-8511-fa30864584db")
-	)
-	(junction
 		(at 327.66 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5524,12 +5518,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1b3e58ef-1de4-4c2d-85e0-cff9092871be")
-	)
-	(junction
-		(at 223.52 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c58ffe2-a0a2-4c67-8c47-113f3526baf5")
 	)
 	(junction
 		(at 92.71 86.36)
@@ -5868,12 +5856,6 @@
 		(uuid "bdd2354a-a1a3-452a-a6dc-2af3be047f1d")
 	)
 	(junction
-		(at 351.79 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c0716e23-52f4-47cb-a243-015c6641b01a")
-	)
-	(junction
 		(at 78.74 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6030,10 +6012,6 @@
 		(uuid "facfd92c-c816-4d52-a102-cbc22fdadc4e")
 	)
 	(no_connect
-		(at 201.93 129.54)
-		(uuid "082043e1-049a-41d1-bed3-1e99ff73d870")
-	)
-	(no_connect
 		(at 116.84 170.18)
 		(uuid "55ed3bab-78b9-41aa-b5e5-8082d5c649ab")
 	)
@@ -6164,16 +6142,6 @@
 			(type default)
 		)
 		(uuid "057093aa-c11d-4d23-ba45-1f1f71a05653")
-	)
-	(wire
-		(pts
-			(xy 351.79 135.89) (xy 384.81 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05967adb-001c-4336-869f-aa6aabcd79d5")
 	)
 	(wire
 		(pts
@@ -6404,16 +6372,6 @@
 			(type default)
 		)
 		(uuid "1830f0c0-02af-4381-9375-c44f7bf35a26")
-	)
-	(wire
-		(pts
-			(xy 350.52 107.95) (xy 351.79 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18efcbab-9363-4b7a-914e-6a65103306fb")
 	)
 	(wire
 		(pts
@@ -6957,16 +6915,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 107.95) (xy 223.52 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e12d982-666d-4660-9c95-c8f753e11666")
-	)
-	(wire
-		(pts
 			(xy 295.91 97.79) (xy 295.91 127)
 		)
 		(stroke
@@ -7447,16 +7395,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 129.54) (xy 205.74 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59e9709e-7607-47f1-ac18-dad48b84a198")
-	)
-	(wire
-		(pts
 			(xy 379.73 97.79) (xy 379.73 82.55)
 		)
 		(stroke
@@ -7474,16 +7412,6 @@
 			(type default)
 		)
 		(uuid "5a8b8860-ce79-40bd-a2af-328a42c150e4")
-	)
-	(wire
-		(pts
-			(xy 351.79 107.95) (xy 351.79 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bd9c020-47ce-4dfd-b0a9-25badedb578e")
 	)
 	(wire
 		(pts
@@ -7514,16 +7442,6 @@
 			(type default)
 		)
 		(uuid "5cc9a221-e4d0-4d33-bb6b-3aec2817995b")
-	)
-	(wire
-		(pts
-			(xy 351.79 134.62) (xy 351.79 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cec12e7-4b4b-4853-ae01-fc55c2a8027c")
 	)
 	(wire
 		(pts
@@ -8037,16 +7955,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 120.65) (xy 205.74 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8370a8c5-ad6d-42f4-9c3c-ede1422e75df")
-	)
-	(wire
-		(pts
 			(xy 309.88 100.33) (xy 382.27 100.33)
 		)
 		(stroke
@@ -8314,16 +8222,6 @@
 			(type default)
 		)
 		(uuid "904d41b6-3c3c-4e16-b751-1e1e378c5fbc")
-	)
-	(wire
-		(pts
-			(xy 223.52 129.54) (xy 223.52 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9175c823-fa40-47e3-97dd-0b6c0c737994")
 	)
 	(wire
 		(pts
@@ -8967,16 +8865,6 @@
 	)
 	(wire
 		(pts
-			(xy 351.79 107.95) (xy 379.73 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0599ed8-6c76-436f-9eac-47e5d17c336c")
-	)
-	(wire
-		(pts
 			(xy 124.46 144.78) (xy 121.92 144.78)
 		)
 		(stroke
@@ -9377,16 +9265,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 120.65) (xy 220.98 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de624875-4453-4504-8d37-da59178feaf3")
-	)
-	(wire
-		(pts
 			(xy 81.28 180.34) (xy 81.28 172.72)
 		)
 		(stroke
@@ -9537,16 +9415,6 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 107.95) (xy 341.63 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8187286-2bba-4753-b1c4-15da7c1bb1c5")
-	)
-	(wire
-		(pts
 			(xy 71.12 115.57) (xy 81.28 115.57)
 		)
 		(stroke
@@ -9644,16 +9512,6 @@
 			(type default)
 		)
 		(uuid "f61f5481-84ae-4568-b177-e4b8c814c647")
-	)
-	(wire
-		(pts
-			(xy 341.63 135.89) (xy 351.79 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6d30d75-e228-4c58-ad34-7fa9139f24af")
 	)
 	(wire
 		(pts
@@ -9865,8 +9723,8 @@
 		)
 		(uuid "4f9d467d-e0f1-46d1-a8a9-411b9c56e645")
 	)
-	(label "(4)"
-		(at 367.03 107.95 0)
+	(label "REFILL"
+		(at 360.68 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10643,7 +10501,7 @@
 	)
 	(global_label "4"
 		(shape output)
-		(at 201.93 120.65 180)
+		(at 191.77 120.65 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10653,7 +10511,7 @@
 		)
 		(uuid "8dff8a6b-9f92-496b-88df-52bab3d97927")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.6402 120.65 0)
+			(at 187.96 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12158,7 +12016,6 @@
 	(symbol
 		(lib_id "74xx:74HC14")
 		(at 213.36 129.54 0)
-		(mirror y)
 		(unit 6)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13947,7 +13804,7 @@
 				)
 			)
 		)
-		(property "Value" "LED(RED)"
+		(property "Value" "LED(GREEN)"
 			(at 270.51 114.6175 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13990,7 +13847,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C22371297"
 			(at 266.7 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -16371,7 +16228,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "470"
 			(at 271.78 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16414,7 +16271,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C23179"
 			(at 271.78 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16991,7 +16848,6 @@
 	(symbol
 		(lib_id "74xx:74HC14")
 		(at 213.36 120.65 0)
-		(mirror y)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18109,7 +17965,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 351.79 130.81 180)
+		(at 194.31 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18119,29 +17975,29 @@
 		(dnp no)
 		(uuid "62255734-c8ed-4713-9349-2b3707f7e642")
 		(property "Reference" "R45"
-			(at 349.25 132.08 0)
+			(at 191.77 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "10K"
-			(at 349.25 129.54 0)
+			(at 191.77 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 353.568 130.81 90)
+			(at 192.532 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18152,7 +18008,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 130.81 0)
+			(at 194.31 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18163,7 +18019,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 351.79 130.81 0)
+			(at 194.31 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18174,7 +18030,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 351.79 130.81 0)
+			(at 194.31 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21693,97 +21549,6 @@
 			(project "Chibi-T_EFI_ArduinoUno"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 346.71 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6041791-fcc3-44de-a573-125834834309")
-		(property "Reference" "R43"
-			(at 346.71 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1K"
-			(at 346.71 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 346.71 109.728 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 346.71 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 346.71 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C21190"
-			(at 346.71 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "99563d2a-3443-4b43-ab90-e7fc7846268b")
-		)
-		(pin "2"
-			(uuid "d0060fa5-177a-4dfc-8559-80e6bf798228")
-		)
-		(instances
-			(project "Chibi-T_EFI_ArduinoUno"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -25425,6 +25190,331 @@
 			(type default)
 		)
 		(uuid "09e72bf7-7e8d-40af-a27d-fab3b1b65bc1")
+	)
+	(wire
+		(pts
+			(xy 191.77 120.65) (xy 194.31 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11ab947a-af03-485a-b0de-e4e2f455bf17")
+	)
+	(wire
+		(pts
+			(xy 194.31 120.65) (xy 203.2 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "460ad6f3-733b-4dda-8cb6-2556ba5a20c6")
+	)
+	(wire
+		(pts
+			(xy 203.2 120.65) (xy 205.74 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "077d8a01-8ff4-4a38-a609-3b11c96ee103")
+	)
+	(wire
+		(pts
+			(xy 203.2 120.65) (xy 203.2 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2a9f0b2-6d52-4c63-8554-94adbc8a6e43")
+	)
+	(wire
+		(pts
+			(xy 203.2 129.54) (xy 205.74 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "563e0334-851e-4a19-9844-72402c6b827b")
+	)
+	(junction
+		(at 194.31 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02a860e8-8ade-45ff-b546-c554169db953")
+	)
+	(junction
+		(at 203.2 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df32625f-4714-45f4-bebf-3ceb7ba0c8f7")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 194.31 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2eb460fd-e3fd-424a-8957-d6e5de0ecb90")
+		(property "Reference" "#PWR055"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 194.666 109.982 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c846727d-0d72-4476-89d2-9e98439a71d6")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 220.98 120.65)
+		(uuid "866ff416-4a23-4386-8e24-5140f32128f3")
+	)
+	(wire
+		(pts
+			(xy 223.52 107.95) (xy 223.52 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7df10876-dafb-4ede-9bc8-baec2c3c26a8")
+	)
+	(wire
+		(pts
+			(xy 341.63 107.95) (xy 379.73 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fb8d69a-dddf-4cdf-9acc-32b16f41fc5d")
+	)
+	(wire
+		(pts
+			(xy 341.63 135.89) (xy 384.81 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c58b1463-ca30-492d-95b4-2224edfe68b6")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 386.08 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "41e35c5e-29c1-4635-a494-87f6a59cc327")
+		(property "Reference" "J24"
+			(at 388.62 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 388.62 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
+			(at 386.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C398546"
+			(at 386.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91a346e8-66ac-4cfc-8a07-85b4a120863e")
+		)
+		(pin "2"
+			(uuid "e3cc6fdb-0c1c-4e64-b18c-e93624d866fd")
+		)
+		(pin "3"
+			(uuid "dafc4065-b6d9-467d-97c2-c15778eca309")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 381 157.48)
+		(uuid "0622b6a2-1f07-456a-bdc4-1cd92f3e303b")
+	)
+	(wire
+		(pts
+			(xy 340.36 160.02) (xy 381 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "721f951c-9b59-4909-9f11-70bf91a148bf")
+	)
+	(label "XIAO_PulseCreate J6-1 (REFILL_IN)"
+		(at 340.36 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "897f221f-48ef-4e0d-a694-f96a2ea64834")
+	)
+	(wire
+		(pts
+			(xy 340.36 162.56) (xy 381 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "369f32be-5357-44d2-b596-20704f45b5ec")
+	)
+	(label "XIAO_PulseCreate J6-2 (GND)"
+		(at 340.36 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "59965ba0-2b84-4333-bef7-ccc414b04cce")
+	)
+	(text "J16 harness (J16-1: do not connect)\nD4 = LOW: refill request (J16-2 = 5V)"
+		(exclude_from_sim no)
+		(at 340.36 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a75a2453-ba33-4907-a748-bcfdab2e0513")
 	)
 	(sheet_instances
 		(path "/"
