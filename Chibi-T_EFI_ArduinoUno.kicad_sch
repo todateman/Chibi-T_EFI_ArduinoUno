@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Chibi-T EFI RMC-RA4M1 Shield")
-		(date "2026-11-20")
-		(rev "2.04")
+		(date "2026-11-30")
+		(rev "2.05")
 		(company "Chibi-T International")
 		(comment 1 "Tomohiro Kusu")
 	)
@@ -6887,16 +6887,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 265.43) (xy 107.95 265.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38fde076-9d36-41c9-a4fe-aabce42042a9")
-	)
-	(wire
-		(pts
 			(xy 389.89 110.49) (xy 387.35 110.49)
 		)
 		(stroke
@@ -7384,16 +7374,6 @@
 			(type default)
 		)
 		(uuid "5248df0c-c853-4d15-ae12-92b334a4eb4b")
-	)
-	(wire
-		(pts
-			(xy 105.41 267.97) (xy 101.6 267.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52917328-17b1-42e9-8916-f25c586fc129")
 	)
 	(wire
 		(pts
@@ -9574,16 +9554,6 @@
 			(type default)
 		)
 		(uuid "e8c07064-7b3a-4f1c-9d02-493ad1c61a98")
-	)
-	(wire
-		(pts
-			(xy 105.41 262.89) (xy 101.6 262.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaea5b5d-279e-48a5-99e9-2d58e61f5b7a")
 	)
 	(wire
 		(pts
@@ -20600,103 +20570,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 96.52 265.43 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
-		(uuid "966e3dc8-cd89-44bc-ba79-3d8dd59072e4")
-		(property "Reference" "J21"
-			(at 93.98 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x03"
-			(at 93.98 266.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 96.52 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 96.52 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2663a9e4-9b08-474e-93a5-bf129a026261")
-		)
-		(pin "2"
-			(uuid "8dbef378-c59f-4c7e-a3a3-337ffc42180c")
-		)
-		(pin "3"
-			(uuid "6de16b2b-8637-4134-87b4-76b42ba06526")
-		)
-		(instances
-			(project "Chibi-T_EFI_ArduinoUno"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 254 102.87 90)
 		(unit 1)
@@ -24824,6 +24697,734 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 68.58 265.43 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "966e3dc8-cd89-44bc-ba79-3d8dd59072e4")
+		(property "Reference" "J21"
+			(at 66.04 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 66.04 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C398546"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb43dc71-6255-4d92-ab6d-55cc0044646f")
+		)
+		(pin "2"
+			(uuid "092143d0-8945-4062-b049-d57941b52d1a")
+		)
+		(pin "3"
+			(uuid "d963cc0f-ed2b-4ab0-bd6a-446af33fb04c")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 82.55 265.43 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0374fcfc-46b8-4d66-a026-82d8fe09f890")
+		(property "Reference" "R48"
+			(at 82.55 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 82.55 273.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 82.55 267.208 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 82.55 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "557b1c41-f01d-4a02-8d9d-98cd9618441b")
+		)
+		(pin "2"
+			(uuid "2125a325-a90f-42cb-8172-cdfe128d3a3e")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 88.9 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6da1ea16-3838-4616-af99-3b23f78455b3")
+		(property "Reference" "C17"
+			(at 92.71 271.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 92.71 274.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 89.8652 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
+			(at 88.9 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3169994-e88d-4eb4-86b2-16fc437b0fc0")
+		)
+		(pin "2"
+			(uuid "5cb37756-6be9-41dc-a7b6-5100c6e767f0")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 53.34 265.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "d9048968-5a37-4ac0-bcdf-ad47660b2d95")
+		(property "Reference" "J23"
+			(at 55.88 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 55.88 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
+			(at 53.34 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C398546"
+			(at 53.34 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48fcc123-d57f-4548-ae2e-9700cfced341")
+		)
+		(pin "2"
+			(uuid "fa8108ef-ad19-4b9c-b1b1-5c35d6633077")
+		)
+		(pin "3"
+			(uuid "34d30eae-b053-4615-9d2e-90041dab21c9")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 76.2 257.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ca99b97-0135-453f-97d6-dc0cddea6ce0")
+		(property "Reference" "R47"
+			(at 78.74 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100K"
+			(at 78.74 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.422 257.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" " C25803"
+			(at 76.2 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "308b45ad-6dd2-4ad2-8d5d-bb462c50d626")
+		)
+		(pin "2"
+			(uuid "7fc00fa0-6fc0-4020-9af8-7dce257aee5e")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 76.2 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15f2834f-1c76-40d6-85ef-56ab80dc1440")
+		(property "Reference" "#PWR037"
+			(at 76.2 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 76.5556 250.952 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9d414a4-5206-431d-a16e-ad06592ac748")
+		)
+		(instances
+			(project "Chibi-T_EFI_ArduinoUno"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 48.26 262.89)
+		(uuid "95027d25-0df5-4e61-82df-e020e8fc18db")
+	)
+	(label "MotorDriver J3-5 (GND)"
+		(at 20.32 267.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f2f073b-8bc6-4a16-b527-5c2b864eb2c8")
+	)
+	(label "MotorDriver J3-4 (V_MON)"
+		(at 20.32 265.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d65a863-09d5-409e-9215-db3ae403a98f")
+	)
+	(wire
+		(pts
+			(xy 73.66 262.89) (xy 105.41 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c1b1e57-1d6c-477b-b260-afda24c3fc3f")
+	)
+	(wire
+		(pts
+			(xy 73.66 265.43) (xy 76.2 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc4d6e1-893f-4e86-87ab-dee64de60fb6")
+	)
+	(wire
+		(pts
+			(xy 76.2 265.43) (xy 78.74 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bddc84e-3220-4768-92a5-6c47e62fa3b8")
+	)
+	(junction
+		(at 76.2 265.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "064a4f04-df49-42a1-b1de-23f8dc0c4c65")
+	)
+	(wire
+		(pts
+			(xy 76.2 265.43) (xy 76.2 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393ca7eb-e18f-4ecb-a87d-166d1ab1e0f1")
+	)
+	(wire
+		(pts
+			(xy 86.36 265.43) (xy 88.9 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7815baff-d3cd-4e38-a69c-68e64bad6a21")
+	)
+	(junction
+		(at 88.9 265.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2aeca18-7e95-40c4-acc4-8e60c2d06046")
+	)
+	(wire
+		(pts
+			(xy 88.9 265.43) (xy 107.95 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce70cf20-4d14-4e2e-a80a-fe78c2f64b48")
+	)
+	(wire
+		(pts
+			(xy 88.9 265.43) (xy 88.9 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b6937e4-7159-4af9-b21f-604e5253640c")
+	)
+	(wire
+		(pts
+			(xy 88.9 276.86) (xy 88.9 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b011f9e-b2f3-40d3-b671-2433a1a24f91")
+	)
+	(wire
+		(pts
+			(xy 88.9 280.67) (xy 100.33 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f19cc07e-1e7c-46fe-bc20-62b059cad124")
+	)
+	(wire
+		(pts
+			(xy 100.33 280.67) (xy 100.33 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c4cd4c4-b9b7-4766-95be-15f016a2cec1")
+	)
+	(junction
+		(at 100.33 267.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3c30e03-5509-4dc5-bdd0-10ad552d56b4")
+	)
+	(wire
+		(pts
+			(xy 73.66 267.97) (xy 100.33 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edf5338d-4b8f-45fa-baa9-7acf9c7bc30a")
+	)
+	(wire
+		(pts
+			(xy 100.33 267.97) (xy 105.41 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca4bd870-e5b2-45fd-b826-e1e38ae6477e")
+	)
+	(wire
+		(pts
+			(xy 20.32 265.43) (xy 48.26 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e10b7f8-b28e-4ddd-ad96-5ea46872ec06")
+	)
+	(wire
+		(pts
+			(xy 20.32 267.97) (xy 48.26 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09e72bf7-7e8d-40af-a27d-fab3b1b65bc1")
 	)
 	(sheet_instances
 		(path "/"
