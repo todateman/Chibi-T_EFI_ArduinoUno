@@ -4662,7 +4662,7 @@
 				)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 0 1.90225 90)
 			(layer "F.Fab")
 			(uuid "3ee69966-c84d-4103-95e2-ca8e9968ed06")
@@ -4721,7 +4721,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4734,7 +4734,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4760,7 +4760,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4786,7 +4786,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7101,7 +7101,7 @@
 				)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 0 1.90225 90)
 			(layer "F.Fab")
 			(uuid "df403d7f-a00c-4ac5-a5b3-4fb2419fcf5b")
@@ -7160,7 +7160,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7173,7 +7173,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7199,7 +7199,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7225,7 +7225,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11845,7 +11845,7 @@
 				)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 0 1.90225 90)
 			(layer "F.Fab")
 			(uuid "4415020f-92fe-4d56-a575-7fd586850325")
@@ -11904,7 +11904,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11917,7 +11917,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11943,7 +11943,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11969,7 +11969,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20252,7 +20252,7 @@
 				)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 0 1.90225 90)
 			(layer "F.Fab")
 			(uuid "57b96125-b28f-4375-8157-1c6ca6788b34")
@@ -20311,7 +20311,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20324,7 +20324,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20350,7 +20350,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20376,7 +20376,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

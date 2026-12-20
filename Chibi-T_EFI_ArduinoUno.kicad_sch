@@ -12449,7 +12449,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 30.48 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -12494,7 +12494,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 35.56 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -12505,7 +12505,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 35.56 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -12527,7 +12527,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 35.56 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -12549,7 +12549,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 35.56 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -13158,7 +13158,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 66.04 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -13203,7 +13203,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 71.12 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -13214,7 +13214,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 71.12 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -13236,7 +13236,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 71.12 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -13258,7 +13258,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 71.12 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -21576,7 +21576,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 30.48 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -21621,7 +21621,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 35.56 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -21632,7 +21632,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 35.56 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -21654,7 +21654,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 35.56 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -21676,7 +21676,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 35.56 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -24137,7 +24137,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DMP32D4S-13"
+		(property "Value" "DMP2165UW-7"
 			(at 66.04 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -24182,7 +24182,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C461086"
+		(property "LCSC" "C388477"
 			(at 71.12 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -24193,7 +24193,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DMP32D4SW-7"
+		(property "Manufacturer Part" "DMP2165UW-7"
 			(at 71.12 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -24215,7 +24215,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C461086"
+		(property "Supplier Part" "C388477"
 			(at 71.12 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -24237,7 +24237,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:250mA"
+		(property "LCSC Part Name" "1个P沟道 耐压:20V 电流:2.5A"
 			(at 71.12 123.19 0)
 			(hide yes)
 			(show_name no)
