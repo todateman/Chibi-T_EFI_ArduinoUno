@@ -8,7 +8,7 @@ ArduinoUnoR4 Minima ないし RMC-RA4M1(rev.2.0)に重ねて使い、クラン�
 - 基板: 2 層、約 68.7 × 53.5 mm
 - KiCad: 10.0 で編集(以前のバージョンでは開けません)
 
-> **Rev 2.06 は未発注・実機未確認です。** 電圧などの値は計算値です。  
+> **Rev 2.06 は 2026-12-20 に JLCPCB へ発注しました。実機では未確認です。** 電圧などの値は計算値です。  
 > **Rev 2.05 以前の基板では、D4 を出力にしないでください。** 74HC14 の出力(U1-10)と衝突します。  
 > リポジトリ名は ArduinoUno ですが、現在の基板は ArduinoUnoR4 Minima / RMC-RA4M1 両対応です。  
 > Arduino Uno 用の最終版(Rev 2.00)はタグ [`ArduinoUno-Shield-2.00`](https://github.com/todateman/Chibi-T_EFI_ArduinoUno/tree/ArduinoUno-Shield-2.00) にあります。
@@ -202,7 +202,7 @@ INJ / IGN / STR の出力は、マイコンのピンが LOW のとき 5V にな�
 
 | Rev | 日付 | 内容 |
 | --- | --- | --- |
-| 2.06 | 2026-11-30 | J16(D4)を予備入力から燃料ポンプの再充填要求の出力に変更(R32 を 470Ω に変更、R45 を D4 のプルアップに変更、R43 を削除、D13 を緑に変更)。電源入力の表示を 7~36V から 8~28V に訂正し、銅箔と基板端の間隔を 0.3mm 以上に変更(2026-12-20)。Q3〜Q6 を在庫切れの DMP32D4SW-7 からピン互換の DMP2165UW-7(C388477)に変更し、シンボルとフットプリントは `DMP32D4SW-7/` を流用(2026-12-20)。未発注([UNOR4_Chibi-T_EFI#21](https://github.com/todateman/UNOR4_Chibi-T_EFI/issues/21)) |
+| 2.06 | 2026-11-30 | J16(D4)を予備入力から燃料ポンプの再充填要求の出力に変更(R32 を 470Ω に変更、R45 を D4 のプルアップに変更、R43 を削除、D13 を緑に変更)。電源入力の表示を 7~36V から 8~28V に訂正し、銅箔と基板端の間隔を 0.3mm 以上に変更(2026-12-20)。Q3〜Q6 を在庫切れの DMP32D4SW-7 からピン互換の DMP2165UW-7(C388477)に変更し、シンボルとフットプリントは `DMP32D4SW-7/` を流用(2026-12-20)。2026-12-20 に JLCPCB へ発注([UNOR4_Chibi-T_EFI#21](https://github.com/todateman/UNOR4_Chibi-T_EFI/issues/21)) |
 | 2.05 | 2026-11-30 | V_MON 監視回路(R47・R48・C17)を追加し、J21 を JST EH 3P に変更。シルクの A4 / A5 を訂正。未発注([#2](https://github.com/todateman/Chibi-T_EFI_ArduinoUno/issues/2)) |
 | 2.04 | 2026-11-20 | A/F センサ用の回路(R33・R34・C16)を追加。未発注 |
 | 2.03 | 2025-02-23 | DC-DC を U4 のモジュールに変更し、SPI・ADC 用コネクタを追加。ADC の端子を修正 |
